@@ -1,0 +1,9 @@
+interface:
+  display_name: "Secure Agentic AI"
+  short_description: "Harden AI agents against OWASP risks"
+  default_prompt: "Use $secure-agentic-ai to threat model and harden this agent against OWASP Agentic AI, MCP, and LLM risks."
+
+policy:
+  # Allow the agent to invoke this skill implicitly when a task matches the
+  # description, in addition to explicit $secure-agentic-ai invocation.
+  allow_implicit_invocation: true
